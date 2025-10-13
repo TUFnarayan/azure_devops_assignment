@@ -1,0 +1,18 @@
+Q1. Explain DevOps in your own words – What problem does it solve compared to traditional 
+development?
+
+ans. DevOps is a modern approach to software development that combines the practices, tools, and philosophies of both software development (Dev) and IT operations (Ops). It aims to improve collaboration and communication between development and operations teams, enabling organizations to deliver software faster, more reliably, and with higher quality. By integrating these traditionally separate functions, DevOps helps streamline the entire software delivery process, from initial development to deployment and maintenance
+
+Here are some key benefits of DevOps over traditional development practices:
+
+1.Faster software delivery through automation and continuous integration/continuous deployment (CI/CD)
+2.Improved collaboration and communication between development and operations teams
+3.Increased deployment frequency and quicker release cycles
+4.Enhanced product quality due to early detection and resolution of issues
+5.Greater reliability and stability in production environments
+6.Faster response to changes, customer feedback, and market demands
+7.Reduced manual work and human errors through automation
+8.Better resource utilization and cost efficiency
+
+
+

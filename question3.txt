@@ -1,0 +1,8 @@
+q3. Explain the difference between CI and CD using a small example.
+ans3. CI (Continuous Integration) is the practice of automatically building and testing code every time a developer makes changes and pushes them to a shared repository. This helps catch errors early and ensures that the codebase is always in a working state.
+
+CD (Continuous Delivery or Continuous Deployment) is the practice of automatically deploying the integrated and tested code to production or staging environments. Continuous Delivery means the code is always ready to be deployed, while Continuous Deployment means the code is automatically deployed to production after passing tests.
+
+Example:
+- CI: A developer pushes new code to GitHub. An automated system runs tests and builds the application to make sure nothing is broken.
+- CD: After the tests pass, the system automatically deploys the new version of the application to a staging or production server, making it available to users without manual intervention.
